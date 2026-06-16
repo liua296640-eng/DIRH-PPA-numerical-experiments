@@ -1,0 +1,6 @@
+Algorithm,CPU_s,PSNR_dB,SSIM,SNR_dB
+Blurred image,,29.4525,0.8616,20.7849
+Proposed Algorithm,3.2867,32.8140,0.8893,24.1465
+Kim-type Algorithm,2.9405,32.1952,0.7934,23.5277
+BM-type Algorithm,3.0128,32.5662,0.8214,23.8987
+Chen-type Algorithm,2.6882,32.3687,0.8060,23.7011

@@ -1,0 +1,5 @@
+Algorithm,Case1_Iter,Case1_CPU_s,Case2_Iter,Case2_CPU_s,Case3_Iter,Case3_CPU_s,Case4_Iter,Case4_CPU_s
+Proposed Algorithm,507,0.021,450,0.020,1075,0.077,997,0.018
+JSY 2024 Algorithm,634,0.029,658,0.091,1179,0.267,1355,0.240
+Kim Algorithm,1985,0.034,2633,0.206,3872,0.514,>4000,0.668
+BM Algorithm,1417,0.033,1878,0.103,2770,0.254,3012,0.482

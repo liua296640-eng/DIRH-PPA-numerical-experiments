@@ -1,0 +1,15 @@
+*.asv
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+.DS_Store
+Thumbs.db
+
+# Generated auxiliary outputs not used in the manuscript
+*_rerun_results.csv
+experiment1_parameter_effects/*.pdf
+experiment2_algorithm_comparison/fig_exp51_TVLS_iter_bar_four_alg_formal_r2024a.png
+experiment2_algorithm_comparison/fig_exp51_TVLS_parameter_robustness_r2024a.*
+experiment3_image_restoration/fig_exp52_peppers_metrics.png
