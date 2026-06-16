@@ -1,4 +1,4 @@
-# Numerical experiments for DIRH-PPA
+# DIRH-PPA
 
 This repository contains the MATLAB code, numerical result tables, and figures used in the numerical experiments of the manuscript on the double inertial relaxed proximal point algorithm with Halpern anchoring.
 
